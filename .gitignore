@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+scores.json
+scores.json.tmp
+games.json
+games.json.tmp

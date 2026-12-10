@@ -1,0 +1,31 @@
+{
+  "name": "wordchain-bot",
+  "version": "1.0.0",
+  "description": "Bot trọng tài trò chơi nối từ tiếng Anh (nối chữ cái cuối) cho Microsoft Teams",
+  "license": "MIT",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "npm run build && node -r dotenv/config dist/index.js",
+    "dev": "tsx watch -r dotenv/config src/index.ts",
+    "play-local": "tsx -r dotenv/config src/play-local.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@microsoft/teams.api": "^2.2.2",
+    "@microsoft/teams.apps": "^2.2.2",
+    "@microsoft/teams.common": "^2.2.2",
+    "dotenv": "^16.6.1",
+    "wordlist-english": "^1.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
